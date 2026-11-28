@@ -1,0 +1,21 @@
+Excel Notes: Hacks
+
+Ctrl + A - 		Select all 
+Ctrl + T 		Table Format
+Alt + H + O + I		Format autofit Column
+Alt + H + O + A 	Format autofit Row
+Alt H + B + A		Table Border
+Ctrl + Shift + T	Get Total
+
+Alt H + A + L		Left Align
+Alt H + A + C		Center Align
+Alt H + A + R		Right Align
+
+Alt D + O 		S.-No-Name-FatherName-MoutherName-TotalMarks 
+(Data Enter make columns and then press the above shortcuts)
+
+Ctrl + Q
+Ctrl Alt +
+Alt H O W: 3
+Alt W V G
+Alt W E F
